@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Art of Investing</title>
+<meta name="description" content="A strategic investment manifesto built on thirteen core principles — timeless Eastern military wisdom distilled into a modern, disciplined investment philosophy.">
+<link rel="canonical" href="https://www.theartofinvesting.org/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Art of Investing">
+<meta property="og:title" content="The Art of Investing">
+<meta property="og:description" content="A strategic investment manifesto built on thirteen core principles.">
+<meta property="og:url" content="https://www.theartofinvesting.org/">
+<meta property="og:image" content="https://www.theartofinvesting.org/images/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/roboto-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/open-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Roboto";font-weight:500;font-style:normal;font-display:swap;src:url(fonts/roboto-500.woff2) format("woff2")}
+@font-face{font-family:"Roboto";font-weight:700;font-style:normal;font-display:swap;src:url(fonts/roboto-700.woff2) format("woff2")}
+@font-face{font-family:"Open Sans";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/open-sans-400.woff2) format("woff2")}
+@font-face{font-family:"Open Sans";font-weight:700;font-style:normal;font-display:swap;src:url(fonts/open-sans-700.woff2) format("woff2")}
+
+:root{
+  --gold:#caa35e;
+  --heading:#857251;
+  --text:#212121;
+  --header-h:55px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--text);font-family:"Open Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+
+/* Header */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:10;height:var(--header-h);display:flex;align-items:center;padding:0 33px;background:transparent;transition:background-color .2s ease,box-shadow .2s ease}
+.site-header.is-scrolled{background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.3),0 2px 2px rgba(0,0,0,.06)}
+.brand{display:flex;align-items:center;text-decoration:none}
+.brand img{width:70px;height:auto}
+.site-title{margin-left:21px;font:500 21px/1 "Roboto",Arial,sans-serif;letter-spacing:1px;color:#fff;transition:color .2s ease}
+.is-scrolled .site-title{color:var(--gold)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;height:100vh;min-height:480px;display:flex;align-items:center;justify-content:center;padding:0 24px;text-align:center;color:#fff;background:#1a1a1a}
+.hero-bg{position:absolute;inset:0;background:url(images/hero.jpg) center/cover no-repeat;will-change:transform}
+.hero-inner{position:relative;max-width:680px}
+.hero h1{margin:0;font:500 59px/1.2 "Roboto",Arial,sans-serif}
+.hero .bar{display:block;width:100px;height:8px;margin:11.7px auto 18px;background:var(--gold)}
+.hero p{margin:0;font-size:24.5px;line-height:1.5}
+.scroll-down{position:absolute;z-index:1;left:50%;bottom:22px;width:48px;height:32px;margin-left:-24px;display:flex;align-items:center;justify-content:center;opacity:.6}
+.scroll-down svg{width:26px;height:16px}
+
+/* Content */
+.wrap{width:calc(100% - 48px);max-width:1155px;margin:0 auto}
+.intro{scroll-margin-top:var(--header-h);padding-top:28px}
+.intro .wrap{display:grid;grid-template-columns:364fr 744fr;column-gap:39px;padding-right:8px;align-items:start}
+.intro img{width:324px;margin:0 auto}
+.intro p{margin:0;padding-top:6px;font-size:18.67px;line-height:1.55;text-align:justify}
+.divider{width:calc(100% - 48px);max-width:1155px;margin:41px auto 0;border:0;border-top:1px solid #dadada}
+
+.principle .wrap{display:grid;grid-template-columns:464fr 645fr;column-gap:38px;padding-right:8px;align-items:start}
+.principle{padding-top:32px}
+.principle + .principle{padding-top:59px}
+.principle figure{margin:0}
+.principle figure img{width:100%;aspect-ratio:464/259;object-fit:cover}
+.principle h2{margin:15px 0 0;font:700 35px/1.51 "Roboto",Arial,sans-serif;color:var(--heading)}
+.principle p{margin:26px 0 0;font-size:16px;line-height:1.57}
+.principle strong,.intro strong{font-weight:700}
+
+/* Footer */
+.site-footer{width:calc(100% - 64px);max-width:1139px;margin:73px auto 0;padding-bottom:31px;font-family:Arial,Helvetica,sans-serif;color:#000}
+.disclaimer p{margin:0 0 19px;font-size:14.67px;line-height:1.2;text-align:justify}
+.disclaimer p:last-child{margin-bottom:0}
+.copyright{margin:65px 0 0;font-size:12px;line-height:1.2}
+
+@media (max-width:767px){
+  .site-header{padding:0 0 0 33px}
+  .hero h1{font-size:50px}
+  .hero p{font-size:23.5px}
+  .intro{padding-top:26px}
+  .intro .wrap{display:block;width:100%;padding:0 25px}
+  .intro img{width:261px}
+  .intro p{padding-top:58.5px}
+  .divider{width:auto;margin:67px 17px 0}
+  .principle .wrap{display:block;width:100%;padding:0 25px}
+  .principle{padding-top:48px}
+  .principle + .principle{padding-top:60px}
+  .principle figure{padding:0 32px}
+  .principle h2{margin-top:62px;font-size:31px;line-height:1.5}
+  .principle p{margin-top:26px}
+  .site-footer{width:100%;padding-left:25px;padding-right:25px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <a class="brand" href="/">
+    <img src="images/logo-small.png" width="70" height="39" alt="投资兵法 The Art of Investing">
+    <span class="site-title">The Art of Investing</span>
+  </a>
+</header>
+
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <h1>The Art of Investing</h1>
+    <span class="bar" aria-hidden="true"></span>
+    <p>A strategic investment manifesto built on thirteen core principles.</p>
+  </div>
+  <a class="scroll-down" href="#intro" aria-label="Scroll down">
+    <svg viewBox="0 0 26 16" aria-hidden="true"><path d="M2 2l11 11L24 2" fill="none" stroke="#fff" stroke-width="3.6"/></svg>
+  </a>
+</section>
+
+<main>
+  <section class="intro" id="intro">
+    <div class="wrap">
+      <img src="images/logo.png" width="680" height="378" alt="投资兵法 — The Art of Investing">
+      <p><strong>The Art of Investing</strong> distills timeless Eastern military wisdom into a modern, disciplined investment philosophy. Rooted in the idea that victory is secured before the battle begins, it emphasizes preparation over prediction—combining fundamental strength, valuation discipline, and risk control to achieve long-term, compounding success. Investing is treated not as speculation, but as a strategic endeavor where patience, system design, and emotional control determine who wins over time.</p>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-01.jpg" width="1400" height="779" alt="Gold chess pieces on stacks of silver coins in front of a stock chart"></figure>
+      <div>
+        <h2>Principle 1 — The Five Pillars of Sustainable Investment Victory</h2>
+        <p>Sustainable investment success is achieved through a disciplined, structured evaluation framework rather than prediction. Opportunities should be assessed across five pillars: <strong>Dao</strong>, representing the fundamental principle of investing in businesses, not just stocks, and aligning knowledge and actions accordingly; <strong>Market Environment</strong>, capturing macroeconomic conditions, cycles, and structural factors that shape opportunity and risk; <strong>Company</strong>, emphasizing rigorous analysis of financial strength, competitive advantages, and management quality; <strong>Investor</strong>, reflecting the individual’s knowledge, risk tolerance, and emotional discipline to navigate volatility; and <strong>Rules</strong>, encompassing defined investment processes, risk management, position sizing, and portfolio oversight. Capital should be deployed only when all pillars are aligned, ensuring that the conditions for durable, sustainable investment success are established prior to engagement.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-02.jpg" width="1388" height="773" loading="lazy" alt="An armoured rider on horseback charging toward a pagoda city"></figure>
+      <div>
+        <h2>Principle 2 — Victory Is Secured Before Capital Is Deployed</h2>
+        <p>Capital is committed only when downside risks are controlled, valuation is compelling, and long-term outcomes are structurally asymmetric in the investor’s favor. Companies must exhibit three core conditions: durable competitive advantages, high-quality, shareholder-aligned management, and reasonable pricing relative to intrinsic value. Ensuring these preconditions establishes a foundation for resilient, high-probability investment outcomes before exposure to market risk.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-03.jpg" width="1388" height="758" loading="lazy" alt="A horseman galloping through desert dust with riders behind him"></figure>
+      <div>
+        <h2>Principle 3 — Speed with Discipline Outperforms Elegant Delay</h2>
+        <p>Execution is critical when high-conviction opportunities arise. Investors must act decisively, balancing thorough analysis with timely action, as unnecessary delay can erode potential returns or increase risk. Disciplined, efficient decision-making ensures that insights are translated into concrete investment advantage without overengineering or hesitation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-04.jpg" width="1388" height="764" loading="lazy" alt="A gold king standing among fallen silver chess pieces"></figure>
+      <div>
+        <h2>Principle 4 — Winning Without Confrontation</h2>
+        <p>Sustainable returns are achieved through structural advantages rather than frequent market confrontation. Long-term positions in high-quality businesses generate compounding returns while minimizing transaction costs. Strategic patience allows investors to capture superior outcomes without engaging in speculative or adversarial capital battles.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-05.jpg" width="1388" height="746" loading="lazy" alt="A gold puzzle piece fitting into a silver puzzle"></figure>
+      <div>
+        <h2>Principle 5 — Know the Market. Know Your Edge</h2>
+        <p>Investment decisions require a deep understanding of both the investor and the underlying business. Investors must assess capital, objectives, risk tolerance, and areas of expertise, while rigorously analyzing company fundamentals and growth prospects. This alignment ensures that strategies are executed within domains of competence, maximizing probability of sustainable success.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-06.jpg" width="1388" height="782" loading="lazy" alt="Hands guarding a metal shield marked with a dollar sign"></figure>
+      <div>
+        <h2>Principle 6 — Prepare to Be Invincible Before Engaging Opportunities</h2>
+        <p>Protecting capital precedes seeking returns. Investors should focus exclusively on high-quality businesses and acquire positions at fair or below-intrinsic-value prices. By minimizing downside exposure at entry, patiently waiting for favorable conditions, and committing only when success probability is clear, investors create structural advantage before engagement.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-07.jpg" width="1388" height="779" loading="lazy" alt="Armoured knights on horseback riding through fire"></figure>
+      <div>
+        <h2>Principle 7 — Strengthen Your Position Even After Success</h2>
+        <p>Profits realized from high-conviction investments should be systematically redeployed into additional high-quality opportunities. This disciplined reinforcement enhances portfolio resilience, compounds returns, and strengthens long-term capital growth, ensuring that success is actively expanded rather than passively realized.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-08.jpg" width="1388" height="773" loading="lazy" alt="A single white pawn facing a row of black chess pieces"></figure>
+      <div>
+        <h2>Principle 8 — Invest Only Where Victory Is Assured</h2>
+        <p>Opportunities should be selected where outcomes are most predictable. Focus should be on companies with durable economic moats, strong brands, and structurally defensible advantages. Equally important is acquiring positions at prices aligned with intrinsic value. Intelligent investing combines careful selection with rigorous valuation to ensure high-probability, low-risk execution.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-09.jpg" width="1388" height="782" loading="lazy" alt="Mounted soldiers riding into a misty battlefield"></figure>
+      <div>
+        <h2>Principle 9 — Avoid Peak Momentum. Act When Pressure Fades</h2>
+        <p>Disciplined investors avoid purchasing at market peaks, instead deploying capital during periods of pessimism, mispricing, or temporary dislocations. Selecting the right businesses and entering at the appropriate time ensures risk is minimized and long-term returns are maximized. Patience and timing, rather than market excitement, are key to sustainable advantage.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-10.jpg" width="1388" height="776" loading="lazy" alt="An armoured knight leading soldiers carrying red and white shields"></figure>
+      <div>
+        <h2>Principle 10 — Prepare for Crisis to Turn Risk into Opportunity</h2>
+        <p>Market crises present both risk and opportunity. Prepared investors maintain sufficient liquidity, monitor fundamentals, and anticipate potential dislocations, enabling decisive action when attractive valuations emerge. By planning for stress events and maintaining readiness, crises can be leveraged to enhance portfolio value rather than impair it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-11.jpg" width="1388" height="773" loading="lazy" alt="A map, compass, coins and notebook laid out on a table"></figure>
+      <div>
+        <h2>Principle 11 — Intelligence Gathering and Analysis Are the Keys to Success</h2>
+        <p>Investment decisions should be grounded in rigorous research and comprehensive analysis. Long-term success depends on systematically collecting, verifying, and interpreting information to identify businesses with durable competitive advantages. Intelligence gathering informs not only timing decisions but also the fundamental selection of resilient, high-quality investments.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-12.jpg" width="1388" height="767" loading="lazy" alt="A water droplet splashing above a reflected chessboard"></figure>
+      <div>
+        <h2>Principle 12 — Victory Favors Those Who Adapt to Changing Conditions</h2>
+        <p>Adaptive investors continuously monitor company performance, industry trends, and market dynamics. Long-term positions are maintained, but adjustments are made decisively when fundamentals shift. Flexibility is exercised through rational, research-driven responses rather than frequent trading, allowing investors to navigate evolving conditions and capture sustainable returns.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="principle">
+    <div class="wrap">
+      <figure><img src="images/principle-13.jpg" width="1388" height="776" loading="lazy" alt="A samurai in full armour seated in a smoky room"></figure>
+      <div>
+        <h2>Principle 13 — Master Strategy and Discipline to Control Outcomes</h2>
+        <p>Successful investing requires a combination of analytical skill, disciplined execution, and emotional resilience. Self-control, psychological fortitude, and strict adherence to established rules ensure that plans are executed reliably. By cultivating mindset, reinforcing discipline, and adhering to process, investors can consistently manage outcomes and achieve sustainable, long-term success.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="disclaimer">
+    <p><strong>Disclaimer:</strong><br>The content provided on this website is for informational and educational purposes only, intended to illustrate investment principles, strategies, and concepts. It does not constitute investment advice, recommendations, or solicitation for any financial product. Investing involves risk, including the potential loss of principal. Visitors should conduct independent analysis or consult a licensed investment advisor before making any investment decisions.</p>
+    <p>The website and its content do not accept liability for any direct or indirect losses arising from the use of the information provided. Past performance or case studies do not guarantee future results. Investors should carefully assess their own risk tolerance and exercise prudence in decision-making.</p>
+    <p>All content on this website is the intellectual property of Million Leaf Pte Ltd and may not be reproduced, referenced, or used for commercial purposes without written permission.</p>
+  </div>
+  <p class="copyright">© 2026 Million Leaf Pte Ltd (UEN : 202344817D) | Website: <a href="https://millionleaf.com">https://millionleaf.com</a></p>
+</footer>
+
+<script>
+(function () {
+  var header = document.querySelector('.site-header');
+  var hero = document.querySelector('.hero');
+  var bg = document.querySelector('.hero-bg');
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var queued = false;
+  function update() {
+    queued = false;
+    var y = window.scrollY || window.pageYOffset;
+    header.classList.toggle('is-scrolled', y > 0);
+    // The hero photo scrolls at half speed, like the original site.
+    if (!still && y <= hero.offsetHeight) bg.style.transform = 'translate3d(0,' + (y * 0.5) + 'px,0)';
+  }
+  window.addEventListener('scroll', function () {
+    if (!queued) { queued = true; window.requestAnimationFrame(update); }
+  }, { passive: true });
+  update();
+})();
+</script>
+</body>
+</html>
